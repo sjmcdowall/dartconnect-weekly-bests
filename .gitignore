@@ -1,0 +1,5 @@
+# Excel temp/lock files
+~$*.xls*
+
+# OpenCode local data
+.opencode/
